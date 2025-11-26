@@ -1,0 +1,49 @@
+/* Tailwind must be first */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Minimal global styles (optional) --- */
+/* Keeps a neutral default that works with Tailwind */
+:root{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  color-scheme: light dark;
+}
+
+/* Page baseline */
+html,body,#root {
+  height: 100%;
+  margin: 0;
+}
+
+/* Make body neutral — Tailwind classes do the heavy lifting */
+body {
+  background-color: transparent; /* let pages choose backgrounds with Tailwind */
+  color: inherit;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Accessible focus outline that pairs well with Tailwind */
+:focus {
+  outline: 4px auto -webkit-focus-ring-color;
+  outline-offset: 2px;
+}
+
+/* A tiny helper for visually-hidden content */
+.sr-only {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+/* Keep any extra global element rules minimal and below */
+a { text-decoration: none; }
